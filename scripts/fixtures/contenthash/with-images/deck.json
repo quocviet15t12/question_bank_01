@@ -1,0 +1,1 @@
+{"meta":{"id":"fixture-images","title":"With Images","kind":"quiz","lang":["vi","en"]},"items":[{"id":"q1","type":"card","front":"![a](img/a.png)","back":"![b](img/b.png)"}]}

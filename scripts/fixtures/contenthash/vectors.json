@@ -1,0 +1,14 @@
+[
+  {
+    "name": "minimal",
+    "contentHash": "648472b69a97171bde48f7f8d873def1ff44ff9737e2a01b189654e27e074f73"
+  },
+  {
+    "name": "with-images",
+    "contentHash": "6bbef26a7cf14fbe2ec47e9c6989a9c1e37f2c80b8a8bfd1669dd9015bfd3691"
+  },
+  {
+    "name": "with-ignored-files",
+    "contentHash": "8de07c12280c3fcca4b34e76e89057c5bf5f1425ba26adadb474e0def00f9226"
+  }
+]

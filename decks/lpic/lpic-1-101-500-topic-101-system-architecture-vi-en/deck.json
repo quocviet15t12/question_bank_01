@@ -1,0 +1,7402 @@
+{
+  "meta": {
+    "id": "topic-101-system-architecture",
+    "title": "LPIC-1 101-500 — Topic 101: System Architecture (VI + EN)",
+    "kind": "quiz",
+    "lang": "en",
+    "format": "studydeck",
+    "formatVersion": 2,
+    "description": "370 câu ôn LPIC-1 Topic 101 (120 câu tổng quát tiếng Việt + 250 câu luyện thi tiếng Anh theo 101.1, 101.2, 101.3)."
+  },
+  "items": [
+    {
+      "id": "vi-001",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "/sys chủ yếu dùng để làm gì?",
+      "choices": [
+        "Chứa bootloader",
+        "Chứa mã nguồn",
+        "Lưu log khởi động",
+        "Trình bày thông tin thiết bị và driver của kernel"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "vi-002",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Root filesystem là gì?",
+      "choices": [
+        "Bộ nhớ NVRAM",
+        "Filesystem gắn tại / chứa hệ thống",
+        "Thư mục home của root trên USB",
+        "Phân vùng swap"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "vi-003",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Vai trò của firmware so với bootloader là gì?",
+      "choices": [
+        "Cả hai là dịch vụ systemd",
+        "Bootloader chạy trước firmware",
+        "Firmware chạy trước rồi chuyển quyền cho bootloader",
+        "Firmware chỉ chạy khi tắt máy"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "vi-004",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "DMA giúp ích gì?",
+      "choices": [
+        "Tạo file thiết bị",
+        "Quản lý người dùng",
+        "Thiết bị truyền dữ liệu với RAM mà CPU ít phải tham gia",
+        "Tăng dung lượng ổ đĩa"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "vi-005",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Hệ điều hành thấy thiết bị nhưng thiết bị không hoạt động. Hướng kiểm tra hợp lý là gì?",
+      "choices": [
+        "Số người dùng",
+        "Tên máy",
+        "Driver hoặc module đã được nạp chưa",
+        "Múi giờ"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "vi-006",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Khi ôn Topic 101, phân biệt /proc, /sys, /dev đúng là gì?",
+      "choices": [
+        "/proc: tiến trình, tài nguyên; /sys: thiết bị; /dev: file thiết bị",
+        "/proc: log; /sys: người dùng; /dev: gói",
+        "Cả ba lưu trên đĩa như nhau",
+        "/dev là nơi đặt bootloader"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "vi-007",
+      "type": "multi",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Những ý nào đúng khi nói về quản lý nguồn (cách phản ứng với sự kiện nguồn)? *(Chọn 2)*",
+      "choices": [
+        "Suspend xóa RAM",
+        "Hibernate không cần đĩa",
+        "Hibernate khôi phục được sau khi tắt nguồn",
+        "Suspend giảm tiêu thụ điện"
+      ],
+      "answer": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "vi-008",
+      "type": "multi",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Những ý nào đúng khi nói về /proc và /sys (hai pseudo-filesystem)? *(Chọn 2)*",
+      "choices": [
+        "Chứa tài liệu người dùng",
+        "Do kernel cung cấp khi hệ thống chạy",
+        "Dùng để xem thông tin hệ thống",
+        "Lưu dữ liệu vĩnh viễn"
+      ],
+      "answer": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "vi-009",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "ACPI liên quan đến việc gì?",
+      "choices": [
+        "Định dạng đĩa",
+        "Cấu hình phần cứng và quản lý nguồn",
+        "Quản lý gói",
+        "Phân giải tên miền"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "vi-010",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Phân vùng extended trong MBR dùng để làm gì?",
+      "choices": [
+        "Chứa các phân vùng logical",
+        "Làm RAM ảo tự động",
+        "Thay bảng phân vùng GPT",
+        "Lưu bootloader UEFI"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "vi-011",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Vì sao cần quyền quản trị để tắt hoặc khởi động lại server?",
+      "choices": [
+        "Vì ảnh hưởng đến mọi người dùng và dịch vụ",
+        "Vì cần mạng",
+        "Vì cần sửa MBR",
+        "Vì cần nạp module"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "vi-012",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "GPT khác MBR ở điểm nào?",
+      "choices": [
+        "Chỉ cho 4 phân vùng",
+        "Không có bảng phân vùng",
+        "Chỉ dùng cho đĩa mềm",
+        "Không cần phân vùng extended để có nhiều phân vùng"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "vi-013",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Block device có đặc điểm gì?",
+      "choices": [
+        "Chỉ đọc từng ký tự theo dòng",
+        "Không thể mount",
+        "Không có file trong /dev",
+        "Đọc ghi dữ liệu theo khối"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "vi-014",
+      "type": "multi",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Những ý nào đúng khi nói về kernel module (phần mở rộng của kernel)? *(Chọn 2)*",
+      "choices": [
+        "Phải cài lại hệ điều hành mới dùng được",
+        "Thường dùng làm driver",
+        "Chỉ nằm trong firmware",
+        "Có thể nạp và gỡ khi đang chạy"
+      ],
+      "answer": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "vi-015",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Mục đích chính của tiện ích cấu hình firmware là gì?",
+      "choices": [
+        "Quản lý người dùng",
+        "Xem log ứng dụng",
+        "Cài đặt gói phần mềm",
+        "Thiết lập phần cứng cơ bản và thứ tự khởi động"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "vi-016",
+      "type": "multi",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Những ý nào đúng khi nói về UEFI và ESP (khởi động hiện đại)? *(Chọn 2)*",
+      "choices": [
+        "Mục khởi động lưu trong NVRAM",
+        "Chương trình EFI nằm trên ESP",
+        "ESP là swap",
+        "UEFI bắt buộc dùng runlevel"
+      ],
+      "answer": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "vi-017",
+      "type": "multi",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Những ý nào đúng khi nói về tên thiết bị ổn định (cách khai báo mount)? *(Chọn 2)*",
+      "choices": [
+        "Dùng LABEL",
+        "Dùng UUID",
+        "Dựa vào số PID",
+        "Dựa vào thứ tự cắm USB"
+      ],
+      "answer": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "vi-018",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Shell khẩn cấp khi boot cho biết điều gì?",
+      "choices": [
+        "Quá trình boot bình thường không hoàn tất",
+        "Đã bật chế độ đồ họa",
+        "Đang cài gói",
+        "Hệ thống đã boot thành công"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "vi-019",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Vì sao không đặt trạng thái reboot làm mặc định?",
+      "choices": [
+        "Máy sẽ khởi động lại liên tục",
+        "Máy chạy chậm hơn",
+        "Không đọc được USB",
+        "Mất GUI vĩnh viễn"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "vi-020",
+      "type": "multi",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Những ý nào đúng khi nói về log hệ thống (ghi nhận sự kiện)? *(Chọn 2)*",
+      "choices": [
+        "Journal là file văn bản thuần",
+        "Có thể xem lại lần boot trước nếu được lưu bền",
+        "Hữu ích khi chẩn đoán",
+        "Ring buffer không bao giờ mất"
+      ],
+      "answer": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "vi-021",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Mount tự động (automount) có ích khi nào?",
+      "choices": [
+        "Chỉ cần gắn filesystem khi có truy cập",
+        "Cần tắt máy",
+        "Cần nạp firmware",
+        "Cần xóa filesystem"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "vi-022",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "NVRAM trong UEFI giữ gì?",
+      "choices": [
+        "Toàn bộ hệ điều hành",
+        "Log web",
+        "File người dùng",
+        "Các mục và thiết lập khởi động"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "vi-023",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Hẹn tắt máy xong nhưng cần làm tiếp. Nên làm gì?",
+      "choices": [
+        "Hủy lệnh đã hẹn",
+        "Rút điện",
+        "Đổi BIOS",
+        "Xóa /etc"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "vi-024",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Kích hoạt theo yêu cầu (on demand) có lợi gì?",
+      "choices": [
+        "Luôn chạy mọi dịch vụ",
+        "Chỉ chạy dịch vụ khi cần, tiết kiệm tài nguyên",
+        "Không cần cấu hình",
+        "Thay cho kernel"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "vi-025",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Tham số kernel dùng để làm gì?",
+      "choices": [
+        "Đổi mật khẩu người dùng",
+        "Điều chỉnh hành vi của kernel lúc khởi động",
+        "Tạo phân vùng",
+        "Cài driver từ mạng"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "vi-026",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Kernel module có vai trò nào phổ biến nhất?",
+      "choices": [
+        "Lưu mật khẩu",
+        "Hiển thị giao diện đồ họa",
+        "Thay thế bootloader",
+        "Bổ sung chức năng, thường là driver, cho kernel"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "vi-027",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Vì sao tham số chỉ đọc (ro) hữu ích lúc đầu boot?",
+      "choices": [
+        "Tăng tốc mạng",
+        "Tắt log",
+        "Ngăn người dùng đăng nhập mãi mãi",
+        "Cho phép kiểm tra filesystem an toàn trước khi ghi"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "vi-028",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Trong SysV, symbolic link trong thư mục runlevel có lợi gì?",
+      "choices": [
+        "Nhân bản kernel",
+        "Dùng chung một script gốc cho nhiều runlevel",
+        "Thay cho log",
+        "Mã hóa script"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "vi-029",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Vì sao nên đặt cấu hình module trong file riêng?",
+      "choices": [
+        "Để module chạy trong BIOS",
+        "Dễ quản lý và ít bị ảnh hưởng khi cập nhật",
+        "Để không cần kernel",
+        "Để tăng dung lượng đĩa"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "vi-030",
+      "type": "multi",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Những ý nào đúng khi nói về tài nguyên phần cứng (thứ thiết bị cần để hoạt động)? *(Chọn 3)*",
+      "choices": [
+        "DMA",
+        "Runlevel",
+        "UUID người dùng",
+        "Cổng I/O",
+        "IRQ"
+      ],
+      "answer": [
+        0,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "vi-031",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Vì sao journal cần công cụ riêng để đọc?",
+      "choices": [
+        "Nó chỉ tồn tại trên giấy",
+        "Nó nằm trong BIOS",
+        "Nó là file ảnh",
+        "Nó được lưu dạng nhị phân"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "vi-032",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Vì sao cần initramfs?",
+      "choices": [
+        "Để lưu dữ liệu người dùng",
+        "Cung cấp công cụ, module để truy cập root filesystem thật",
+        "Để làm swap",
+        "Để thay BIOS"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "vi-033",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Đặc điểm của quản lý phụ thuộc trong systemd là gì?",
+      "choices": [
+        "Unit cần thiết được khởi động theo quan hệ giữa chúng",
+        "Không dịch vụ nào phụ thuộc nhau",
+        "Người dùng phải chạy tay từng unit",
+        "Mọi dịch vụ chạy theo bảng chữ cái"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "vi-034",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Đổi target mặc định khác chuyển target ngay ở điểm nào?",
+      "choices": [
+        "Chuyển ngay chỉ có ở lần boot sau",
+        "Không khác",
+        "Đổi mặc định tắt máy ngay",
+        "Đổi mặc định có tác dụng ở lần boot sau"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "vi-035",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Pseudo-filesystem khác filesystem thông thường ở điểm nào?",
+      "choices": [
+        "Chỉ đọc được bằng Windows",
+        "Nội dung do kernel tạo ra trong bộ nhớ",
+        "Được lưu trong MBR",
+        "Luôn nằm trên USB"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "vi-036",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Trong chuỗi boot, thành phần nào mount các filesystem khai báo cho hệ thống sau khi có root?",
+      "choices": [
+        "Firmware",
+        "POST",
+        "MBR",
+        "Hệ thống đang khởi tạo, dựa trên /etc/fstab"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "vi-037",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Vì sao gửi SIGTERM trước SIGKILL?",
+      "choices": [
+        "Để ghi lại MBR",
+        "SIGTERM mạnh hơn",
+        "Cho tiến trình cơ hội dọn dẹp và thoát an toàn",
+        "SIGKILL không hoạt động"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "vi-038",
+      "type": "multi",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Những ý nào đúng khi nói về chuyển trạng thái hệ thống (đổi runlevel hoặc target)? *(Chọn 2)*",
+      "choices": [
+        "Nên cảnh báo người dùng trước",
+        "Luôn cài lại kernel",
+        "Có thể làm dừng một số dịch vụ",
+        "Không bao giờ ảnh hưởng phiên làm việc"
+      ],
+      "answer": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "vi-039",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Bootloader làm nhiệm vụ gì?",
+      "choices": [
+        "Cấp địa chỉ IP",
+        "Nạp kernel và truyền tham số",
+        "Tạo tài khoản",
+        "Quản lý gói"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "vi-040",
+      "type": "multi",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Những ý nào đúng khi nói về udev và D-Bus (hạ tầng hỗ trợ thiết bị và tiến trình)? *(Chọn 2)*",
+      "choices": [
+        "D-Bus giúp tiến trình trao đổi thông điệp",
+        "D-Bus là bus PCI",
+        "Cả hai là filesystem",
+        "udev quản lý file thiết bị"
+      ],
+      "answer": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": "vi-041",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "start khác enable ở điểm nào?",
+      "choices": [
+        "Hai lệnh giống hệt",
+        "start chạy ngay, enable đặt chạy lúc boot",
+        "start xóa dịch vụ",
+        "enable chạy ngay, start đặt lúc boot"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "vi-042",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "D-Bus là gì?",
+      "choices": [
+        "Một loại bus phần cứng như PCI",
+        "Một bootloader",
+        "Cơ chế truyền thông điệp giữa các tiến trình",
+        "Một filesystem"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "vi-043",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "MBR chứa những gì theo cách hiểu tổng quát?",
+      "choices": [
+        "Log hệ thống",
+        "Toàn bộ kernel",
+        "Danh sách người dùng",
+        "Mã khởi động ban đầu và bảng phân vùng"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "vi-044",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Số ở cuối tên như sda2 biểu thị gì?",
+      "choices": [
+        "Số runlevel",
+        "Số người dùng",
+        "Số ổ đĩa",
+        "Số phân vùng"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "vi-045",
+      "type": "multi",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Những ý nào đúng khi nói về initramfs (hệ thống file tạm)? *(Chọn 2)*",
+      "choices": [
+        "Là firmware",
+        "Nằm trong RAM khi boot",
+        "Là nơi lưu file người dùng",
+        "Hỗ trợ truy cập root thật"
+      ],
+      "answer": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "vi-046",
+      "type": "multi",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Những ý nào đúng khi nói về bootloader (chương trình nạp kernel)? *(Chọn 2)*",
+      "choices": [
+        "Quản lý dịch vụ sau boot",
+        "Thực hiện POST",
+        "Có thể truyền tham số",
+        "Có thể cho chọn kernel"
+      ],
+      "answer": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "vi-047",
+      "type": "multi",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Những ý nào đúng khi nói về nguồn thông tin khi lỗi boot (nơi để chẩn đoán)? *(Chọn 2)*",
+      "choices": [
+        "Danh sách font",
+        "Lịch sử trình duyệt",
+        "Log hệ thống",
+        "Thông báo kernel"
+      ],
+      "answer": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "vi-048",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Ưu điểm của khởi động dịch vụ song song là gì?",
+      "choices": [
+        "Không cần kernel",
+        "Không cần log",
+        "Rút ngắn thời gian boot",
+        "Giảm số dịch vụ"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "vi-049",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Vì sao quyền truy cập menu bootloader và firmware cần được bảo vệ?",
+      "choices": [
+        "Vì làm chậm mạng",
+        "Vì chúng chứa email",
+        "Người có quyền đó có thể đổi cách hệ thống khởi động",
+        "Vì chúng tự xóa file"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "vi-050",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Cách học nào giúp nhớ lâu các lệnh của Topic 101?",
+      "choices": [
+        "Chỉ nhớ vị trí chữ cái",
+        "Chỉ đọc đáp án một lần",
+        "Bỏ qua câu sai",
+        "Tự gõ thử trên máy lab và ôn lại theo khoảng cách"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "vi-051",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Ưu điểm của việc nạp module khi cần là gì?",
+      "choices": [
+        "Không tốn bộ nhớ",
+        "Không cần firmware",
+        "Thêm chức năng mà không phải biên dịch lại toàn bộ kernel",
+        "Không cần ổ đĩa"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "vi-052",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Vì sao dùng UUID thay cho tên như /dev/sdb1?",
+      "choices": [
+        "Tên sdb1 không mount được",
+        "UUID thay được filesystem",
+        "UUID không phụ thuộc thứ tự phát hiện ổ",
+        "UUID làm ổ nhanh hơn"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "vi-053",
+      "type": "multi",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Những ý nào đúng khi nói về acpid và logind (xử lý sự kiện nguồn)? *(Chọn 2)*",
+      "choices": [
+        "Biên dịch module",
+        "Phản ứng với đóng nắp máy",
+        "Chia phân vùng",
+        "Phản ứng với phím nguồn"
+      ],
+      "answer": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "vi-054",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Vì sao UEFI được xem là linh hoạt hơn BIOS?",
+      "choices": [
+        "Đọc được filesystem và chạy chương trình EFI",
+        "Không cần CPU",
+        "Chỉ đọc 440 byte đầu",
+        "Không cần bộ nhớ"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "vi-055",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Menu của bootloader giúp ích gì khi kernel mới bị lỗi?",
+      "choices": [
+        "Xóa log lỗi",
+        "Cho phép chọn kernel khác để khởi động",
+        "Đổi bảng phân vùng",
+        "Tự sửa phần cứng"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "vi-056",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Lọc log theo lần boot có lợi ích gì?",
+      "choices": [
+        "Đổi runlevel",
+        "So sánh lần boot lỗi với lần hiện tại",
+        "Nạp module",
+        "Tăng tốc ổ đĩa"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "vi-057",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Tham số module là gì?",
+      "choices": [
+        "Giá trị tùy chỉnh hành vi của module",
+        "Kích thước ổ đĩa",
+        "Số hiệu runlevel",
+        "Tên người viết module"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "vi-058",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Thiết bị USB không có kernel module riêng có thể vẫn dùng được vì sao?",
+      "choices": [
+        "USB không cần phần mềm",
+        "MBR điều khiển thiết bị",
+        "Firmware thay thế kernel",
+        "Ứng dụng có thể giao tiếp trực tiếp với thiết bị"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "vi-059",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Phân vùng là gì?",
+      "choices": [
+        "Một vùng được chia ra trên ổ đĩa",
+        "Một loại RAM",
+        "Một module",
+        "Một tiến trình"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "vi-060",
+      "type": "multi",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Những ý nào đúng khi nói về dịch vụ nền (tiến trình phục vụ hệ thống)? *(Chọn 2)*",
+      "choices": [
+        "Có thể khởi động và dừng",
+        "Có thể được bật lúc boot",
+        "Luôn cần người dùng đăng nhập đồ họa",
+        "Không thể xem trạng thái"
+      ],
+      "answer": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "vi-061",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Một máy không có bus PCI thì điều gì đúng?",
+      "choices": [
+        "Không dùng được USB",
+        "Không có kernel",
+        "Máy không chạy được Linux",
+        "Lệnh liệt kê PCI không có nhiều ý nghĩa"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "vi-062",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Vai trò của cgroups trong quản lý dịch vụ là gì?",
+      "choices": [
+        "Đặt tên ổ đĩa",
+        "Lưu mục boot",
+        "Tạo bảng phân vùng",
+        "Theo dõi, nhóm các tiến trình của dịch vụ"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "vi-063",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Tiến trình init có vai trò gì?",
+      "choices": [
+        "Định dạng ổ đĩa",
+        "Khởi động và quản lý các dịch vụ",
+        "Nạp firmware",
+        "Kiểm tra phần cứng POST"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "vi-064",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Thiết bị ngoại vi tích hợp là gì?",
+      "choices": [
+        "Phần mềm chạy nền",
+        "Thiết bị chỉ cắm qua USB",
+        "Thiết bị gắn sẵn trên mainboard",
+        "Phân vùng ẩn"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "vi-065",
+      "type": "multi",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Những ý nào đúng khi nói về systemd (trình quản lý hệ thống)? *(Chọn 2)*",
+      "choices": [
+        "Xử lý phụ thuộc giữa các unit",
+        "Là firmware",
+        "Chỉ chạy trên Windows",
+        "Quản lý dịch vụ"
+      ],
+      "answer": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": "vi-066",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "IRQ dùng để làm gì?",
+      "choices": [
+        "Mã hóa dữ liệu",
+        "Đặt tên ổ đĩa",
+        "Thiết bị báo cho CPU rằng cần được xử lý",
+        "Lưu thứ tự boot"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "vi-067",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Lên lịch tắt máy thay vì tắt ngay có lợi gì?",
+      "choices": [
+        "Không cần quyền quản trị",
+        "Giữ nguyên RAM sau khi tắt",
+        "Người dùng có thời gian chuẩn bị",
+        "Sửa lỗi phần cứng"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "vi-068",
+      "type": "multi",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Những ý nào đúng khi nói về xử lý thiết bị không hoạt động (các bước chẩn đoán)? *(Chọn 2)*",
+      "choices": [
+        "Kiểm tra thiết bị được nhận diện",
+        "Kiểm tra module và thông báo kernel",
+        "Đổi tên người dùng",
+        "Gửi wall"
+      ],
+      "answer": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "vi-069",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Phần mềm nào chạy đầu tiên khi máy tính được bật?",
+      "choices": [
+        "Shell",
+        "Firmware (BIOS/UEFI)",
+        "Kernel",
+        "Trình quản lý dịch vụ"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "vi-070",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Vì sao không gỡ được module đang được sử dụng?",
+      "choices": [
+        "Vì module luôn cố định",
+        "Gỡ lúc đó có thể làm hỏng hoạt động đang dùng nó",
+        "Vì module nằm trong BIOS",
+        "Vì thiếu mạng"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "vi-071",
+      "type": "multi",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Những ý nào đúng khi nói về driver thiết bị (phần mềm điều khiển phần cứng)? *(Chọn 2)*",
+      "choices": [
+        "Giúp kernel giao tiếp với thiết bị",
+        "Chỉ dùng cho ổ đĩa",
+        "Luôn do firmware thay thế",
+        "Có thể ở dạng module"
+      ],
+      "answer": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": "vi-072",
+      "type": "multi",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Những ý nào đúng khi nói về vai trò của PID 1 (tiến trình đầu tiên)? *(Chọn 2)*",
+      "choices": [
+        "Có thể là PID bất kỳ",
+        "Quản lý việc khởi động dịch vụ",
+        "Do kernel khởi chạy",
+        "Là firmware"
+      ],
+      "answer": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "vi-073",
+      "type": "multi",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Những ý nào đúng khi nói về firmware (phần mềm nhúng trên mainboard)? *(Chọn 2)*",
+      "choices": [
+        "Có thể cấu hình thiết bị tích hợp",
+        "Được cài bằng trình quản lý gói cho mỗi người dùng",
+        "Chỉ chạy sau khi đăng nhập",
+        "Chạy trước hệ điều hành"
+      ],
+      "answer": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": "vi-074",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Chế độ single user thường dùng để làm gì?",
+      "choices": [
+        "Chơi đa phương tiện",
+        "Phục vụ nhiều người dùng",
+        "Chạy web server",
+        "Bảo trì, cứu hộ hệ thống"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "vi-075",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Việc đầu tiên hợp lý khi một thiết bị tích hợp hoàn toàn không được hệ điều hành nhìn thấy là gì?",
+      "choices": [
+        "Kiểm tra thiết bị có bị tắt trong firmware không",
+        "Xóa log",
+        "Cài lại hệ điều hành",
+        "Đổi target mặc định"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "vi-076",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Vì sao nhiều lệnh xem phần cứng cần quyền root?",
+      "choices": [
+        "Vì chúng cần mạng",
+        "Để chạy nhanh hơn",
+        "Để đọc được đầy đủ thông tin hệ thống",
+        "Vì chúng sửa bootloader"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "vi-077",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Suspend và hibernate khác nhau thế nào?",
+      "choices": [
+        "Suspend tắt hẳn máy",
+        "Hibernate chỉ tắt màn hình",
+        "Suspend giữ dữ liệu trong RAM, hibernate ghi ra đĩa",
+        "Không khác nhau"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "vi-078",
+      "type": "multi",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Những ý nào đúng khi nói về xem phần cứng (nguồn thông tin)? *(Chọn 2)*",
+      "choices": [
+        "File trong /proc và /sys",
+        "Lệnh chuyên dụng",
+        "Lịch sử shell",
+        "Cấu hình email"
+      ],
+      "answer": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "vi-079",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Cổng I/O dùng để làm gì?",
+      "choices": [
+        "Đăng nhập từ xa",
+        "Kết nối mạng TCP",
+        "Trao đổi dữ liệu, điều khiển giữa CPU và thiết bị",
+        "Lưu bootloader"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "vi-080",
+      "type": "multi",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Những ý nào đúng khi nói về phòng tránh mất dữ liệu khi tắt máy (thói quen quản trị)? *(Chọn 2)*",
+      "choices": [
+        "Tắt máy bằng lệnh đúng cách",
+        "Kill mọi tiến trình bằng SIGKILL ngay từ đầu",
+        "Ngắt điện đột ngột",
+        "Báo trước cho người dùng"
+      ],
+      "answer": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": "vi-081",
+      "type": "multi",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Những ý nào đúng khi nói về udev (trình quản lý thiết bị)? *(Chọn 2)*",
+      "choices": [
+        "Xử lý sự kiện phần cứng",
+        "Là bootloader",
+        "Có thể tùy biến bằng rule",
+        "Thay thế kernel"
+      ],
+      "answer": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "vi-082",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Hệ init hiện đại được dùng phổ biến nhất trên các distro là gì?",
+      "choices": [
+        "SysVinit",
+        "Upstart",
+        "systemd",
+        "GRUB"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "vi-083",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Rule udev cho phép làm gì?",
+      "choices": [
+        "Quy định cách xử lý và đặt tên thiết bị",
+        "Biên dịch kernel",
+        "Chia phân vùng tự động cho MBR",
+        "Đặt mật khẩu BIOS"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "vi-084",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "/dev chứa gì?",
+      "choices": [
+        "File cấu hình dịch vụ",
+        "Ảnh kernel",
+        "File đại diện cho thiết bị",
+        "Gói phần mềm"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "vi-085",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Log khởi động giúp ích gì?",
+      "choices": [
+        "Tăng tốc boot",
+        "Tìm nguyên nhân lỗi khi boot",
+        "Quản lý phân vùng",
+        "Thay cho backup"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "vi-086",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Coldplug khác hotplug ở điểm nào?",
+      "choices": [
+        "Dung lượng thiết bị",
+        "Loại CPU",
+        "Hãng sản xuất",
+        "Thời điểm thiết bị được phát hiện: lúc bật máy hay khi đang chạy"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "vi-087",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Danh sách đen (blacklist) module có ý nghĩa gì?",
+      "choices": [
+        "Nạp module sớm hơn",
+        "Ngăn module tự động được nạp",
+        "Mã hóa module",
+        "Xóa file module khỏi đĩa"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "vi-088",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Single user mode thường có đặc điểm gì?",
+      "choices": [
+        "Mở mọi dịch vụ mạng",
+        "Ít dịch vụ chạy, dành cho quản trị viên",
+        "Chạy đồ họa đầy đủ",
+        "Cho khách đăng nhập từ xa"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "vi-089",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Trong systemd, unit là gì?",
+      "choices": [
+        "Một đơn vị RAM",
+        "Một phân vùng",
+        "Một người dùng",
+        "Đối tượng được quản lý, mô tả bằng cấu hình"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "vi-090",
+      "type": "multi",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Những ý nào đúng khi nói về thiết bị lưu trữ (nơi giữ dữ liệu lâu dài)? *(Chọn 3)*",
+      "choices": [
+        "Thẻ SD",
+        "Thanh ghi CPU",
+        "RAM",
+        "HDD",
+        "SSD"
+      ],
+      "answer": [
+        0,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "vi-091",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Secure Boot nhằm mục đích gì?",
+      "choices": [
+        "Chỉ cho phép phần mềm khởi động đã ký hợp lệ",
+        "Đặt mật khẩu đăng nhập",
+        "Chặn mọi thiết bị USB",
+        "Mã hóa toàn bộ ổ đĩa"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "vi-092",
+      "type": "multi",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Những ý nào đúng khi nói về tham số kernel (tùy chọn lúc boot)? *(Chọn 2)*",
+      "choices": [
+        "Có thể đặt cố định qua cấu hình bootloader",
+        "Lưu trong /dev",
+        "Có thể đặt tạm thời",
+        "Chỉ đặt được khi biên dịch"
+      ],
+      "answer": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "vi-093",
+      "type": "multi",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Những ý nào đúng khi nói về tắt máy an toàn (cách kết thúc phiên làm việc)? *(Chọn 2)*",
+      "choices": [
+        "Rút điện ngay",
+        "Xóa log trước khi tắt",
+        "Thông báo cho người dùng",
+        "Để tiến trình kết thúc đúng cách"
+      ],
+      "answer": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "vi-094",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Khi hệ thống không boot được đến màn đăng nhập, cách tiếp cận nào hợp lý?",
+      "choices": [
+        "Thay mọi linh kiện",
+        "Xác định giai đoạn bị dừng rồi đọc thông báo tương ứng",
+        "Cài lại ngay",
+        "Tắt hết log"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "vi-095",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Mục đích của POST là gì?",
+      "choices": [
+        "Mount thư mục home",
+        "Phát hiện lỗi phần cứng cơ bản trước khi boot tiếp",
+        "Khởi động web server",
+        "Cài kernel"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "vi-096",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Hotplug nghĩa là gì?",
+      "choices": [
+        "Khởi động lại nhanh",
+        "Tăng tốc CPU",
+        "Nhận thiết bị khi hệ thống đang chạy",
+        "Cắm thiết bị khi máy tắt"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "vi-097",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Kernel là gì?",
+      "choices": [
+        "Giao diện dòng lệnh",
+        "Chương trình cài đặt",
+        "Trình soạn thảo",
+        "Phần lõi quản lý phần cứng và tài nguyên"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "vi-098",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Thông báo wall phù hợp trong tình huống nào?",
+      "choices": [
+        "Ghi log kernel",
+        "Sắp bảo trì làm gián đoạn người đang đăng nhập",
+        "Cài driver",
+        "Gửi email cho khách hàng"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "vi-099",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Vì sao phải cảnh báo người dùng trước khi tắt server?",
+      "choices": [
+        "Để họ kịp lưu công việc",
+        "Để nạp module",
+        "Để udev cập nhật",
+        "Để tăng tốc tắt máy"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "vi-100",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "udev làm nhiệm vụ gì?",
+      "choices": [
+        "Gửi email cảnh báo",
+        "Quản lý file thiết bị khi phần cứng thay đổi",
+        "Chia phân vùng",
+        "Nạp kernel"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "vi-101",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Chữ cái trong tên ổ sd (a, b, c) thường phản ánh điều gì?",
+      "choices": [
+        "Năm sản xuất",
+        "Dung lượng ổ",
+        "Thứ tự kernel phát hiện ổ",
+        "Loại filesystem"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "vi-102",
+      "type": "multi",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Những ý nào đúng khi nói về quá trình boot (chuỗi giai đoạn khởi động)? *(Chọn 2)*",
+      "choices": [
+        "Firmware chạy trước bootloader",
+        "Kernel được nạp trước init",
+        "Dịch vụ chạy trước kernel",
+        "init chạy trước firmware"
+      ],
+      "answer": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "vi-103",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Vì sao tên ổ đĩa có thể khiến mount sai?",
+      "choices": [
+        "Kernel không hỗ trợ phân vùng",
+        "Tên ổ do người dùng đặt ngẫu nhiên",
+        "Thứ tự phát hiện ổ có thể thay đổi",
+        "Ổ đĩa không có file thiết bị"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "vi-104",
+      "type": "multi",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Những ý nào đúng khi nói về so sánh SysV và systemd (hai cách khởi tạo)? *(Chọn 2)*",
+      "choices": [
+        "SysV dùng script và runlevel",
+        "SysV chỉ dùng socket",
+        "systemd dùng unit và target",
+        "systemd bắt buộc /etc/inittab"
+      ],
+      "answer": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "vi-105",
+      "type": "multi",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Những ý nào đúng khi nói về đặt tên thiết bị lưu trữ (quy tắc trong /dev)? *(Chọn 2)*",
+      "choices": [
+        "NVMe và SD không có phân vùng",
+        "Tên phụ thuộc loại thiết bị",
+        "Mọi ổ đều tên /dev/disk",
+        "Tên sdX có thể thay đổi giữa các lần boot"
+      ],
+      "answer": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "vi-106",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Vì sao ESP nên là phân vùng riêng?",
+      "choices": [
+        "Để chứa thư mục home",
+        "Để tăng dung lượng RAM",
+        "Để làm swap",
+        "Firmware cần đọc được nó để chạy chương trình khởi động"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "vi-107",
+      "type": "multi",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Những ý nào đúng khi nói về BIOS và UEFI (chuẩn firmware khởi động máy)? *(Chọn 2)*",
+      "choices": [
+        "BIOS nằm trên phân vùng /home",
+        "UEFI là chuẩn mới hơn BIOS",
+        "Cả hai thực hiện kiểm tra phần cứng khi bật máy",
+        "UEFI là một distro Linux"
+      ],
+      "answer": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "vi-108",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Runlevel hay target thể hiện điều gì?",
+      "choices": [
+        "Trạng thái hệ thống với một nhóm dịch vụ",
+        "Loại CPU",
+        "Định dạng filesystem",
+        "Phiên bản kernel"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "vi-109",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Dịch vụ chạy nhưng không tự chạy sau reboot. Nguyên nhân hợp lý là gì?",
+      "choices": [
+        "Thiếu thẻ SD",
+        "MBR hỏng",
+        "Chưa được bật (enable) lúc boot",
+        "CPU không hỗ trợ"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "vi-110",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Kernel ring buffer có tính chất nào?",
+      "choices": [
+        "Chỉ chứa log web",
+        "Nằm trong MBR",
+        "Lưu vĩnh viễn",
+        "Dung lượng giới hạn, thông báo cũ bị ghi đè"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "vi-111",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Sửa tham số kernel ngay trong menu GRUB có đặc điểm gì?",
+      "choices": [
+        "Sửa luôn BIOS",
+        "Xóa initramfs",
+        "Được lưu vĩnh viễn",
+        "Chỉ áp dụng cho lần khởi động đó"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "vi-112",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Công cụ nào phù hợp nhất với nhóm việc \"xem phần cứng\"?",
+      "choices": [
+        "lspci, lsusb",
+        "telinit, runlevel",
+        "enable, disable",
+        "wall, shutdown"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "vi-113",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "/proc chủ yếu cung cấp thông tin gì?",
+      "choices": [
+        "Thư mục người dùng",
+        "Tài liệu hướng dẫn",
+        "File cài đặt",
+        "Tiến trình và tài nguyên hệ thống"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "vi-114",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Vì sao thứ tự boot quan trọng?",
+      "choices": [
+        "Quyết định tốc độ mạng",
+        "Quyết định dung lượng RAM",
+        "Quyết định tên người dùng",
+        "Firmware chọn thiết bị để khởi động theo thứ tự đó"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "vi-115",
+      "type": "multi",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Những ý nào đúng khi nói về SysVinit (hệ init truyền thống)? *(Chọn 2)*",
+      "choices": [
+        "Dùng script khởi động dịch vụ",
+        "Kích hoạt socket là tính năng cốt lõi",
+        "Dùng unit file làm cấu hình chính",
+        "Dùng khái niệm runlevel"
+      ],
+      "answer": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": "vi-116",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Khi ổ đĩa lỗi không boot, vì sao dùng phương tiện cứu hộ?",
+      "choices": [
+        "Để nâng cấp CPU",
+        "Để xóa firmware",
+        "Để đổi tên ổ",
+        "Để chạy hệ thống khác và đọc dữ liệu, log trên ổ đó"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "vi-117",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Trạng thái \"đang chạy\" và \"bật lúc boot\" có quan hệ thế nào?",
+      "choices": [
+        "Chỉ một trong hai tồn tại",
+        "Là hai thuộc tính độc lập",
+        "Luôn giống nhau",
+        "Do BIOS quyết định"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "vi-118",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Daemon là gì?",
+      "choices": [
+        "Một loại ổ đĩa",
+        "Tiến trình chạy nền cung cấp dịch vụ",
+        "Một người dùng quản trị",
+        "Một file log"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "vi-119",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Thông tin trong /proc và /sys sau khi tắt máy ra sao?",
+      "choices": [
+        "Chuyển sang swap",
+        "Không còn, sẽ được tạo lại khi chạy",
+        "Giữ nguyên trên đĩa",
+        "Được ghi vào MBR"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "vi-120",
+      "type": "single",
+      "topic": "0. Kiến thức tổng quát (VI)",
+      "tags": [
+        "lpic-101",
+        "vi",
+        "tong-quat",
+        "0."
+      ],
+      "question": "Target trong systemd gần với khái niệm nào của SysV?",
+      "choices": [
+        "IRQ",
+        "Kernel module",
+        "Partition",
+        "Runlevel"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "en-001",
+      "type": "single",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "Which lsusb option selects a device by Bus and Device number?",
+      "choices": [
+        "-s",
+        "-d",
+        "-t",
+        "-b"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "en-002",
+      "type": "multi",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "Which information does modinfo provide? *(Choose 3)*",
+      "choices": [
+        "License",
+        "Dependencies",
+        "Parameters",
+        "IRQ usage per CPU",
+        "Current runlevel"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "en-003",
+      "type": "command",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "Type the option of modprobe that removes a module:",
+      "answer": [
+        "-r"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-004",
+      "type": "single",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "A router with no other storage gets an external USB hard drive. What name is expected on a modern kernel?",
+      "choices": [
+        "/dev/hda",
+        "/dev/nvme0n1",
+        "/dev/sda",
+        "/dev/usb0"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "en-005",
+      "type": "single",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "After adding a second SATA disk, a healthy server no longer boots. What should be checked first?",
+      "choices": [
+        "The contents of /var/log/wtmp",
+        "The swap size",
+        "The default runlevel",
+        "The boot device order in the firmware setup"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "en-006",
+      "type": "multi",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "Which lsmod columns exist? *(Choose 3)*",
+      "choices": [
+        "Module",
+        "Size",
+        "Vendor",
+        "Used by",
+        "IRQ"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "id": "en-007",
+      "type": "single",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "What does the Size column of lsmod represent?",
+      "choices": [
+        "Size of the device in megabytes",
+        "Size of the module file in blocks",
+        "Number of dependent modules",
+        "Memory used by the module in bytes"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "en-008",
+      "type": "single",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "A disk has 1 primary and 1 extended partition. The first logical partition is:",
+      "choices": [
+        "sda4",
+        "sda5",
+        "sda3",
+        "sda2"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "en-009",
+      "type": "single",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "/etc/fstab uses /dev/sdb1 and the mount fails after adding another disk. What is the best fix?",
+      "choices": [
+        "Refer to the filesystem by UUID or LABEL",
+        "Disable udev",
+        "Use /dev/hdb1",
+        "Rename the disk in /proc"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "en-010",
+      "type": "single",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "Which pseudo-filesystem is known as sysfs and is used by udev?",
+      "choices": [
+        "/run",
+        "/dev",
+        "/sys",
+        "/proc"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "en-011",
+      "type": "single",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "An MBR disk has 3 primary partitions and 1 extended partition. What number does the first logical partition get?",
+      "choices": [
+        "5",
+        "1",
+        "4",
+        "3"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "en-012",
+      "type": "single",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "A virtual machine disk must be checked for its partition layout and mount points at a glance. Which command?",
+      "choices": [
+        "lsmod",
+        "lspci",
+        "dmesg --clear",
+        "lsblk"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "en-013",
+      "type": "command",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "Command that shows details about a module file:",
+      "answer": [
+        "modinfo"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-014",
+      "type": "command",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "Directory (full path) for custom udev rules:",
+      "answer": [
+        "/etc/udev/rules.d"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-015",
+      "type": "command",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "An SD card is the first card in the system. Give the device of its first partition:",
+      "answer": [
+        "/dev/mmcblk0p1"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-016",
+      "type": "single",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "A faulty sound driver must be unloaded together with its unused dependencies. Which command?",
+      "choices": [
+        "modinfo -r snd-hda-intel",
+        "lsmod -r snd-hda-intel",
+        "modprobe -r snd-hda-intel",
+        "modprobe -p snd-hda-intel"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "en-017",
+      "type": "single",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "A USB fingerprint reader was plugged in. Which command confirms the kernel sees it on the USB bus?",
+      "choices": [
+        "lsusb",
+        "lspci",
+        "runlevel",
+        "modinfo"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "en-018",
+      "type": "command",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "You need to load the module e1000e with its dependencies. Type the command (without sudo):",
+      "answer": [
+        "modprobe e1000e"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-019",
+      "type": "command",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "File (full path) listing interrupts:",
+      "answer": [
+        "/proc/interrupts"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-020",
+      "type": "single",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "Which command shows a module's description, license and dependencies?",
+      "choices": [
+        "lspci",
+        "udevadm trigger",
+        "lsmod",
+        "modinfo"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "en-021",
+      "type": "single",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "A technician needs to disable the unused on-board audio controller before installing Linux. Where should this be done first?",
+      "choices": [
+        "In /etc/inittab",
+        "In the BIOS/UEFI configuration utility",
+        "In /etc/fstab",
+        "With journalctl"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "en-022",
+      "type": "single",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "What is a coldplug device?",
+      "choices": [
+        "One with no driver",
+        "One added while the system runs",
+        "One already present when the machine powers on",
+        "One stored on optical media"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "en-023",
+      "type": "single",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "What disk name follows /dev/sdz?",
+      "choices": [
+        "/dev/sdza1",
+        "/dev/sea",
+        "/dev/sdaa",
+        "/dev/sd1"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "en-024",
+      "type": "multi",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "A technician wants to see the kernel driver used by a PCI card. Which commands show it? *(Choose 2)*",
+      "choices": [
+        "lsusb -t",
+        "lsmod -k",
+        "modinfo -p",
+        "lspci -s 01:00.0 -v",
+        "lspci -s 01:00.0 -k"
+      ],
+      "answer": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "en-025",
+      "type": "multi",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "Which statements about udev are correct? *(Choose 2)*",
+      "choices": [
+        "It applies rules to hardware events",
+        "It creates device files dynamically",
+        "It is the bootloader",
+        "It stores files only in the MBR",
+        "It replaces the kernel"
+      ],
+      "answer": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "en-026",
+      "type": "single",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "You must identify the model of a graphics card without opening the case. Which command do you use?",
+      "choices": [
+        "dmidecode --list-usb",
+        "lsusb",
+        "lspci",
+        "lsmod"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "en-027",
+      "type": "multi",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "Which settings can typically be changed in the firmware setup utility? *(Choose 2)*",
+      "choices": [
+        "Boot device order",
+        "udev rules",
+        "Default systemd target",
+        "Enable or disable integrated peripherals",
+        "/etc/fstab entries"
+      ],
+      "answer": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": "en-028",
+      "type": "single",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "On legacy IDE naming, /dev/hdc is:",
+      "choices": [
+        "Primary channel slave",
+        "Primary channel master",
+        "Secondary channel master",
+        "Secondary channel slave"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "en-029",
+      "type": "command",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "A module name must be blocked. Complete the line: ______ nouveau",
+      "answer": [
+        "blacklist"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-030",
+      "type": "single",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "Which command lists loaded kernel modules?",
+      "choices": [
+        "lsmod",
+        "lspci -m",
+        "lsdev",
+        "modlist"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "en-031",
+      "type": "multi",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "Which commands list hardware connected to a bus? *(Choose 2)*",
+      "choices": [
+        "lsusb",
+        "lspci",
+        "wall",
+        "shutdown",
+        "runlevel"
+      ],
+      "answer": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "en-032",
+      "type": "single",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "Where should persistent per-module settings preferably be stored?",
+      "choices": [
+        "/sys/module.conf",
+        "/etc/modprobe.d/<name>.conf",
+        "/proc/modules",
+        "/etc/modules/<name>.ini"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "en-033",
+      "type": "multi",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "Which facts about MBR partitioning are true? *(Choose 2)*",
+      "choices": [
+        "GPT requires an extended partition",
+        "At most four primary partitions",
+        "Partitions have no numbers",
+        "Logical partitions start at 1",
+        "Logical partitions start at number 5"
+      ],
+      "answer": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "en-034",
+      "type": "single",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "You need the verbose descriptor of the USB device with ID 1781:0c9f. Which command?",
+      "choices": [
+        "lspci -v -d 1781:0c9f",
+        "lsusb -v -d 1781:0c9f",
+        "modinfo 1781:0c9f",
+        "lsusb -v -s 1781:0c9f"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "en-035",
+      "type": "single",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "lspci is missing or useless on an ARM board such as a Raspberry Pi. Why?",
+      "choices": [
+        "USB replaces /proc",
+        "ARM has no kernel modules",
+        "The board has no PCI bus",
+        "sysfs is not supported"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "en-036",
+      "type": "single",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "Two devices seem to conflict over an IRQ. Which file shows interrupt usage per CPU?",
+      "choices": [
+        "/proc/interrupts",
+        "/proc/meminfo",
+        "/proc/cmdline",
+        "/proc/dma"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "en-037",
+      "type": "single",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "A new server has one SATA disk. A USB stick is then inserted. What is its likely name?",
+      "choices": [
+        "/dev/sda2",
+        "/dev/fd0",
+        "/dev/sdb",
+        "/dev/hdb"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "en-038",
+      "type": "single",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "Which keys commonly open the firmware setup utility?",
+      "choices": [
+        "Del or F2",
+        "Print Screen",
+        "Ctrl+C",
+        "Alt+Tab"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "en-039",
+      "type": "multi",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "Which are mass storage devices? *(Choose 2)*",
+      "choices": [
+        "Keyboard",
+        "NVMe SSD",
+        "Sound card",
+        "SD card",
+        "Network card"
+      ],
+      "answer": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "en-040",
+      "type": "command",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "Command that lists PCI devices:",
+      "answer": [
+        "lspci"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-041",
+      "type": "command",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "You want to read CPU details from procfs. Give the full path:",
+      "answer": [
+        "/proc/cpuinfo"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-042",
+      "type": "single",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "You need a custom name for a specific USB device every time it is plugged in. Where do you put the rule?",
+      "choices": [
+        "/etc/init.d/",
+        "/etc/udev/rules.d/",
+        "/etc/modprobe.d/",
+        "/proc/udev/"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "en-043",
+      "type": "single",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "An old x86 server refuses to boot without a keyboard. What is the fix?",
+      "choices": [
+        "Blacklist the keyboard module",
+        "Run telinit q",
+        "Disable the halt-on-keyboard-error option in firmware",
+        "Add init=/bin/bash"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "en-044",
+      "type": "single",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "The nouveau module must always load with modeset=0. Which line belongs in /etc/modprobe.d/nouveau.conf?",
+      "choices": [
+        "install nouveau 0",
+        "options nouveau modeset=0",
+        "blacklist nouveau modeset=0",
+        "alias nouveau modeset=0"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "en-045",
+      "type": "single",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "Which file lists registered DMA channels?",
+      "choices": [
+        "/dev/dma",
+        "/proc/dma",
+        "/proc/ioports",
+        "/sys/dma.conf"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "en-046",
+      "type": "single",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "What is the name of the second partition on the first SD card?",
+      "choices": [
+        "/dev/sda2",
+        "/dev/mmcblk02",
+        "/dev/mmcblk1p2",
+        "/dev/mmcblk0p2"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "en-047",
+      "type": "multi",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "You must stop a module from auto-loading and keep configuration persistent. Which are appropriate? *(Choose 2)*",
+      "choices": [
+        "Run lsmod -r",
+        "Delete /sys",
+        "Store it in a .conf file under /etc/modprobe.d/",
+        "Edit /proc/modules",
+        "Add a blacklist line"
+      ],
+      "answer": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "en-048",
+      "type": "single",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "Which statement describes /proc and /sys?",
+      "choices": [
+        "They are copied from the ESP",
+        "They exist only in memory while the system runs",
+        "They are ext4 partitions",
+        "They are stored in the MBR"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "en-049",
+      "type": "single",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "Which device is the first floppy drive?",
+      "choices": [
+        "/dev/flp0",
+        "/dev/fd1",
+        "/dev/sda0",
+        "/dev/fd0"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "en-050",
+      "type": "multi",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "A new USB device does not work. Which checks are useful? *(Choose 2)*",
+      "choices": [
+        "Inspect kernel messages with dmesg",
+        "Run wall",
+        "Edit /etc/inittab",
+        "Run lsusb",
+        "Change the default target"
+      ],
+      "answer": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": "en-051",
+      "type": "single",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "A network card does not work and you want to see which driver handles PCI device 02:00.0. Which command?",
+      "choices": [
+        "modinfo 02:00.0",
+        "lspci -s 02:00.0 -k",
+        "lsmod -s 02:00.0",
+        "lsusb -k 02:00.0"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "en-052",
+      "type": "single",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "What does the \"Used by\" column of lsmod show?",
+      "choices": [
+        "Modules or users depending on the module",
+        "The PCI address",
+        "The module author",
+        "The user who loaded it"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "en-053",
+      "type": "single",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "modprobe -r bluetooth returns \"Module bluetooth is in use\". What is the most likely reason?",
+      "choices": [
+        "The module file is missing",
+        "The user needs to reboot into runlevel 6",
+        "The module is blacklisted",
+        "A running process is using the module"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "en-054",
+      "type": "single",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "After installing the proprietary NVIDIA driver, nouveau must not auto-load. What do you add?",
+      "choices": [
+        "remove nouveau",
+        "blacklist nouveau",
+        "disable nouveau",
+        "options nouveau off"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "en-055",
+      "type": "single",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "You need verbose details only for the device at PCI address 04:02.0. Which command is correct?",
+      "choices": [
+        "lspci -d 04:02.0",
+        "lsusb -s 04:02.0 -v",
+        "lspci -t 04:02.0",
+        "lspci -s 04:02.0 -v"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "en-056",
+      "type": "command",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "Directory containing device files:",
+      "answer": [
+        "/dev"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-057",
+      "type": "single",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "Which file lists registered I/O port regions?",
+      "choices": [
+        "/proc/interrupts",
+        "/dev/port.list",
+        "/proc/ioports",
+        "/proc/iomem.conf"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "en-058",
+      "type": "single",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "You want to know only the parameters accepted by the nouveau module. Which command?",
+      "choices": [
+        "modinfo -a nouveau",
+        "modprobe -p nouveau",
+        "modinfo -p nouveau",
+        "lsmod -p nouveau"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "en-059",
+      "type": "multi",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "Which are valid names for partitions? *(Choose 2)*",
+      "choices": [
+        "/dev/mmcblk01",
+        "/dev/nvme0p1n1",
+        "/dev/nvme0n1p1",
+        "/dev/sd1a",
+        "/dev/mmcblk0p1"
+      ],
+      "answer": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "en-060",
+      "type": "single",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "Storage devices in /dev are which type?",
+      "choices": [
+        "Character devices only",
+        "Block devices",
+        "Named pipes",
+        "Sockets"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "en-061",
+      "type": "single",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "You must format partition 3 of the second NVMe drive (namespace 1). Which device is it?",
+      "choices": [
+        "/dev/nvme2n1p3",
+        "/dev/nvme1n3",
+        "/dev/nvme1n1p3",
+        "/dev/nvme0n2p3"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "en-062",
+      "type": "single",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "You want to check whether your CPU is listed as affected by Meltdown. Which file do you read?",
+      "choices": [
+        "/proc/ioports",
+        "/proc/interrupts",
+        "/proc/dma",
+        "/proc/cpuinfo"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "en-063",
+      "type": "command",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "Command that lists USB devices:",
+      "answer": [
+        "lsusb"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-064",
+      "type": "single",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "What is the main role of D-Bus?",
+      "choices": [
+        "Storing boot logs",
+        "Partitioning disks",
+        "Loading the kernel",
+        "Message passing between processes"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "en-065",
+      "type": "single",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "A USB disk inserted while the system is running is detected automatically. This is called:",
+      "choices": [
+        "Coldstart",
+        "Hotplug",
+        "POST",
+        "Coldplug"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "en-066",
+      "type": "command",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "Directory where sysfs is mounted:",
+      "answer": [
+        "/sys"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-067",
+      "type": "single",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "You want a tree view showing which driver each USB device uses. Which command?",
+      "choices": [
+        "lspci -k",
+        "lsmod -t",
+        "lsusb -d",
+        "lsusb -t"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "en-068",
+      "type": "command",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "Command that lists loaded kernel modules:",
+      "answer": [
+        "lsmod"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-069",
+      "type": "multi",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "Which pseudo-filesystems provide hardware information? *(Choose 2)*",
+      "choices": [
+        "/home",
+        "/boot",
+        "/sys",
+        "/etc",
+        "/proc"
+      ],
+      "answer": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "en-070",
+      "type": "single",
+      "topic": "101.1 Hardware settings",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.1"
+      ],
+      "question": "Which component creates device files in /dev dynamically?",
+      "choices": [
+        "udev",
+        "initctl",
+        "grub",
+        "dbus"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "en-071",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "Which command lists recorded boots?",
+      "choices": [
+        "dmesg --list",
+        "journalctl --list-boots",
+        "journalctl --boots-all",
+        "systemctl list-boots"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "en-072",
+      "type": "multi",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "Which statements describe BIOS booting? *(Choose 2)*",
+      "choices": [
+        "It loads first-stage code from the MBR",
+        "It runs POST",
+        "It reads EFI applications from the ESP",
+        "It uses NVRAM boot entries to run .efi files"
+      ],
+      "answer": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "en-073",
+      "type": "multi",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "Which are init systems or service managers? *(Choose 3)*",
+      "choices": [
+        "systemd",
+        "GRUB",
+        "Upstart",
+        "udev",
+        "SysVinit"
+      ],
+      "answer": [
+        0,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "en-074",
+      "type": "multi",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "Which are pieces of an MBR? *(Choose 2)*",
+      "choices": [
+        "Bootstrap code",
+        "Kernel image",
+        "Partition table",
+        "NVRAM",
+        "initramfs"
+      ],
+      "answer": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "en-075",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "Which log location should be read from rescue media when boot fails late?",
+      "choices": [
+        "/dev/log.d/",
+        "/proc/log/",
+        "/var/log/",
+        "/sys/log/"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "en-076",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "Installing another OS overwrote the MBR on a UEFI system, yet Linux can still be selected. Why?",
+      "choices": [
+        "UEFI keeps a copy of the MBR in RAM",
+        "The kernel repairs the MBR before boot",
+        "UEFI does not rely on the MBR boot code",
+        "GPT forbids writing the first sector"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "en-077",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "A colleague runs cat on a journal file and sees unreadable data. Why?",
+      "choices": [
+        "The disk is encrypted",
+        "The journal is a binary format",
+        "The file is an MBR",
+        "The journal is empty by design"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "en-078",
+      "type": "fill",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "Variable in /etc/default/grub for kernel parameters:",
+      "answer": [
+        "GRUB_CMDLINE_LINUX"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-079",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "maxcpus=0 is equivalent to:",
+      "choices": [
+        "quiet",
+        "acpi=off",
+        "nosmp",
+        "single"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "en-080",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "Which init system did Ubuntu use before moving to systemd?",
+      "choices": [
+        "OpenRC",
+        "launchd",
+        "runit",
+        "Upstart"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "en-081",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "Why is root often first mounted with ro?",
+      "choices": [
+        "To allow it to be checked safely before writing",
+        "To hide boot messages",
+        "To disable init",
+        "To speed up the MBR"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "en-082",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "You forgot the root password and want a shell immediately after the kernel boots. Which parameter?",
+      "choices": [
+        "root=/bin/bash",
+        "quiet=bash",
+        "init=/bin/bash",
+        "mem=bash"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "en-083",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "What is the most common Linux bootloader on x86?",
+      "choices": [
+        "GRUB",
+        "initctl",
+        "udev",
+        "Upstart"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "en-084",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "Boot stops with \"ALERT! /dev/sda3 does not exist. Dropping to a shell!\". What is the cause?",
+      "choices": [
+        "The BIOS password is wrong",
+        "systemd has no default target",
+        "The kernel cannot find the given root device",
+        "The swap is full"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "en-085",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "What is the ESP?",
+      "choices": [
+        "An encrypted swap partition",
+        "The EFI System Partition",
+        "The early startup process",
+        "The extended partition"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "en-086",
+      "type": "multi",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "Which features belong to systemd? *(Choose 3)*",
+      "choices": [
+        "Dependency-based startup",
+        "Strictly sequential startup",
+        "Mandatory /etc/inittab",
+        "cgroups",
+        "Socket activation"
+      ],
+      "answer": [
+        0,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "en-087",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "dmesg output scrolls too fast. Which option shows readable output through a pager?",
+      "choices": [
+        "-H",
+        "-k",
+        "-b",
+        "-P"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "en-088",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "Which parameter lists available video modes?",
+      "choices": [
+        "mode=ask",
+        "vga=ask",
+        "vga=off",
+        "video=list"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "en-089",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "A network card failed during boot and you want the kernel ring buffer. Which command?",
+      "choices": [
+        "runlevel",
+        "lsmod",
+        "dmesg",
+        "wall"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "en-090",
+      "type": "command",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "File (full path) showing current kernel parameters:",
+      "answer": [
+        "/proc/cmdline"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-091",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "You edited /etc/default/grub. What must you run next?",
+      "choices": [
+        "systemctl reload grub",
+        "grub-mkconfig -o /boot/grub/grub.cfg",
+        "telinit q",
+        "grub-install -c /etc/default/grub"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "en-092",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "Which is the correct boot sequence?",
+      "choices": [
+        "Firmware, bootloader, kernel, init",
+        "Kernel, bootloader, firmware, init",
+        "Firmware, init, kernel, bootloader",
+        "Bootloader, firmware, init, kernel"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "en-093",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "Which filesystem is most commonly used for the ESP?",
+      "choices": [
+        "ext4",
+        "NTFS",
+        "FAT32",
+        "XFS"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "en-094",
+      "type": "fill",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "Abbreviation of the firmware that replaces BIOS:",
+      "answer": [
+        "UEFI"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-095",
+      "type": "command",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "A dmesg user wants human-readable output. Type the long option:",
+      "answer": [
+        "--human"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-096",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "What does the initramfs provide?",
+      "choices": [
+        "The user home directories",
+        "The partition table",
+        "A temporary root filesystem with needed modules",
+        "The firmware settings"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "en-097",
+      "type": "multi",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "Which files can reside in the ESP? *(Choose 2)*",
+      "choices": [
+        "EFI diagnostic tools",
+        "User home directories",
+        "EFI bootloaders",
+        "/etc/passwd",
+        "The swap area"
+      ],
+      "answer": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "en-098",
+      "type": "multi",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "Which events cause the kernel ring buffer content to be lost? *(Choose 2)*",
+      "choices": [
+        "Logging out",
+        "Running dmesg --clear",
+        "Power off",
+        "Running dmesg -H"
+      ],
+      "answer": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "en-099",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "You need the parameters the running kernel was booted with. Which file?",
+      "choices": [
+        "/var/log/wtmp",
+        "/proc/cmdline",
+        "/proc/cpuinfo",
+        "/etc/default/grub"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "en-100",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "You suspect ACPI causes a hang at boot. Which parameter disables it?",
+      "choices": [
+        "quiet",
+        "vga=off",
+        "noacpi.unit=1",
+        "acpi=off"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "en-101",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "SysVinit is based on:",
+      "choices": [
+        "Jobs and events only",
+        "Runlevels",
+        "Cgroups snapshots",
+        "Units"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "en-102",
+      "type": "multi",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "Which parameters affect how root is mounted? *(Choose 3)*",
+      "choices": [
+        "maxcpus",
+        "rootflags",
+        "ro",
+        "vga",
+        "rw"
+      ],
+      "answer": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "en-103",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "The GRUB menu is hidden on a BIOS machine. Which key do you hold?",
+      "choices": [
+        "Tab",
+        "Esc",
+        "Shift",
+        "F12 after login"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "en-104",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "Where does UEFI store its boot entries?",
+      "choices": [
+        "NVRAM",
+        "MBR",
+        "initramfs",
+        "/etc/fstab"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "en-105",
+      "type": "command",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "journalctl short option to read from another directory:",
+      "answer": [
+        "-D"
+      ],
+      "match": "exact"
+    },
+    {
+      "id": "en-106",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "What do the timestamps at the left of dmesg indicate by default?",
+      "choices": [
+        "The process ID",
+        "Unix epoch time",
+        "Seconds since the kernel started loading",
+        "Minutes since login"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "en-107",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "What does POST stand for?",
+      "choices": [
+        "Power-on self-test",
+        "Power-off shutdown timer",
+        "Partition of system table",
+        "Pre-OS service target"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "en-108",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "What is the default persistent journal directory?",
+      "choices": [
+        "/run/dmesg/",
+        "/var/log/journal/",
+        "/proc/journal/",
+        "/etc/journal/"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "en-109",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "A custom kernel built its root filesystem driver as a module but has no initramfs. What happens?",
+      "choices": [
+        "Only the GUI fails",
+        "udev rules are deleted",
+        "The MBR is erased",
+        "The root filesystem cannot be mounted"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "en-110",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "At boot you want to reach the graphical target once. Which parameter?",
+      "choices": [
+        "runlevel=graphical.service",
+        "target=graphical",
+        "systemd.unit=graphical.target",
+        "init=graphical.target"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "en-111",
+      "type": "fill",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "Type the kernel parameter that sets root to the first partition of the first SATA disk:",
+      "answer": [
+        "root=/dev/sda1"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-112",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "Which journalctl option shows only kernel messages?",
+      "choices": [
+        "-k",
+        "-D",
+        "-f",
+        "-u"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "en-113",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "What does dmesg --clear do?",
+      "choices": [
+        "Removes old kernels",
+        "Clears NVRAM",
+        "Empties the kernel ring buffer",
+        "Deletes /var/log"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "en-114",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "Which component loads the kernel into memory?",
+      "choices": [
+        "dbus",
+        "udev",
+        "init",
+        "Bootloader"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "en-115",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "You must reject unsigned EFI applications on a company laptop. Which feature do you enable?",
+      "choices": [
+        "Coldplug",
+        "quiet",
+        "ACPI",
+        "Secure Boot"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "en-116",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "You want to boot once into single-user mode from GRUB. Which value can be added?",
+      "choices": [
+        "1",
+        "quiet",
+        "6",
+        "0"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "en-117",
+      "type": "multi",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "Which are kernel parameters? *(Choose 3)*",
+      "choices": [
+        "maxcpus",
+        "modinfo",
+        "telinit",
+        "root",
+        "wall",
+        "quiet"
+      ],
+      "answer": [
+        0,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "en-118",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "A test must simulate a machine with 512 MB of RAM. Which parameter?",
+      "choices": [
+        "maxmem=512M",
+        "vga=512",
+        "mem=512M",
+        "ram=512"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "en-119",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "A distribution starts services in parallel and supports socket activation. Which init system is this most likely?",
+      "choices": [
+        "SysVinit",
+        "GRUB",
+        "getty",
+        "systemd"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "en-120",
+      "type": "command",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "journalctl long option that lists boots:",
+      "answer": [
+        "--list-boots"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-121",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "Boot fails because the root partition is wrong; it is actually /dev/sda3. Which parameter fixes it?",
+      "choices": [
+        "rootflags=sda3",
+        "root=/dev/sda3",
+        "boot=sda3",
+        "init=/dev/sda3"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "en-122",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "A BIOS machine fails right after POST because the first sector is damaged. Which structure is affected?",
+      "choices": [
+        "ESP",
+        "MBR",
+        "initramfs",
+        "/var/log/journal"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "en-123",
+      "type": "fill",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "You need a shell instead of init. Type the full kernel parameter:",
+      "answer": [
+        "init=/bin/bash"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-124",
+      "type": "command",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "Type the command to show messages from the previous boot using the journal:",
+      "answer": [
+        "journalctl -b -1"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-125",
+      "type": "fill",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "Abbreviation of the first 512-byte sector with the DOS partition table:",
+      "answer": [
+        "MBR"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-126",
+      "type": "multi",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "Which commands show messages of the current boot? *(Choose 2)*",
+      "choices": [
+        "journalctl --list-boots",
+        "journalctl -b -2",
+        "journalctl -b",
+        "journalctl -b -1",
+        "journalctl -b 0"
+      ],
+      "answer": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "en-127",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "How many bytes of the MBR hold the first-stage bootstrap code?",
+      "choices": [
+        "1024",
+        "440",
+        "512",
+        "64"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "en-128",
+      "type": "fill",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "PID of the init process:",
+      "answer": [
+        "1"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-129",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "You want the kernel to use only two CPUs. Which parameter?",
+      "choices": [
+        "maxcpus=2",
+        "nosmp=2",
+        "cpus=off",
+        "mem=2"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "en-130",
+      "type": "command",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "Command used to query the systemd journal:",
+      "answer": [
+        "journalctl"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-131",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "The GRUB menu is hidden on a UEFI machine. Which key is used?",
+      "choices": [
+        "Ctrl+Alt",
+        "Del",
+        "Shift",
+        "Esc"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "en-132",
+      "type": "multi",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "Which are true about the initramfs? *(Choose 2)*",
+      "choices": [
+        "It helps access the real root filesystem",
+        "It is loaded by the bootloader together with the kernel",
+        "It is the BIOS setup utility",
+        "It is a permanent swap file"
+      ],
+      "answer": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "en-133",
+      "type": "fill",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "Partition where EFI applications are stored (abbreviation):",
+      "answer": [
+        "ESP"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-134",
+      "type": "multi",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "You want the parameter acpi=off to persist. Which steps are needed? *(Choose 2)*",
+      "choices": [
+        "Regenerate grub.cfg",
+        "Run dmesg --clear",
+        "Add it to GRUB_CMDLINE_LINUX",
+        "Edit /etc/inittab",
+        "Edit /proc/cmdline"
+      ],
+      "answer": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "en-135",
+      "type": "command",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "Command that prints the kernel ring buffer:",
+      "answer": [
+        "dmesg"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-136",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "Which parameter sets mount options for the root filesystem?",
+      "choices": [
+        "rootflags",
+        "mountroot",
+        "rootopts",
+        "fsflags"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "en-137",
+      "type": "fill",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "Type the command that regenerates /boot/grub/grub.cfg:",
+      "answer": [
+        "grub-mkconfig -o /boot/grub/grub.cfg"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-138",
+      "type": "multi",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "A system must be debugged at boot. Which parameters help reach a minimal environment? *(Choose 2)*",
+      "choices": [
+        "quiet",
+        "1",
+        "vga=ask",
+        "mem=64G",
+        "init=/bin/bash"
+      ],
+      "answer": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "en-139",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "Which variable in /etc/default/grub holds persistent kernel parameters?",
+      "choices": [
+        "KERNEL_OPTS_PERM",
+        "GRUB_CMDLINE_LINUX",
+        "GRUB_DEFAULT_KERNEL",
+        "GRUB_INIT"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "en-140",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "What happens to the initramfs after the real system takes over?",
+      "choices": [
+        "It is written to the MBR",
+        "It stays mounted on /",
+        "It is removed from RAM",
+        "It becomes swap"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "en-141",
+      "type": "multi",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "A UEFI system does not list Linux at boot. Which items are worth checking? *(Choose 2)*",
+      "choices": [
+        "The runlevel in /etc/inittab",
+        "The wall command",
+        "NVRAM boot entries",
+        "The EFI application in the ESP"
+      ],
+      "answer": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "en-142",
+      "type": "command",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "File (full path) edited for persistent GRUB parameters:",
+      "answer": [
+        "/etc/default/grub"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-143",
+      "type": "multi",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "Which statements describe UEFI? *(Choose 3)*",
+      "choices": [
+        "It uses NVRAM entries",
+        "It depends on the 440-byte MBR code",
+        "It has no firmware",
+        "It can read filesystems",
+        "It supports Secure Boot"
+      ],
+      "answer": [
+        0,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "en-144",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "A systemd server rebooted unexpectedly. Which command shows messages from the previous boot?",
+      "choices": [
+        "journalctl -b 0",
+        "journalctl -b -1",
+        "dmesg -b -1",
+        "journalctl -b 1 --clear"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "en-145",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "What is the first userspace program normally started by the kernel?",
+      "choices": [
+        "init",
+        "sshd",
+        "getty",
+        "bash"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "en-146",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "A machine beeps and reports a hardware fault before any bootloader appears. Which stage detected it?",
+      "choices": [
+        "POST",
+        "init",
+        "systemd",
+        "initramfs"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "en-147",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "The disk of a dead machine is mounted at /mnt/hd. How do you read its journal?",
+      "choices": [
+        "journalctl -D /mnt/hd/var/log/journal",
+        "journalctl -b /mnt/hd",
+        "cat /mnt/hd/var/log/journal",
+        "dmesg -D /mnt/hd"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "en-148",
+      "type": "single",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "Which parameter hides most boot messages?",
+      "choices": [
+        "ro",
+        "quiet",
+        "nomsg",
+        "silent=1"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "en-149",
+      "type": "multi",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "Which are valid ways to read kernel boot messages on a systemd system? *(Choose 2)*",
+      "choices": [
+        "lsblk",
+        "journalctl -k",
+        "modinfo",
+        "dmesg",
+        "wall"
+      ],
+      "answer": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "en-150",
+      "type": "command",
+      "topic": "101.2 Boot the system",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.2"
+      ],
+      "question": "Name of the temporary RAM root filesystem:",
+      "answer": [
+        "initramfs"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-151",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Which signal cannot be caught or ignored by a process during shutdown?",
+      "choices": [
+        "SIGTERM",
+        "SIGKILL",
+        "SIGHUP",
+        "SIGINT"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "en-152",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Which signal is sent to processes first during shutdown?",
+      "choices": [
+        "SIGTERM",
+        "SIGKILL",
+        "SIGSTOP",
+        "SIGHUP"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "en-153",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "A scheduled reboot must be cancelled. Which command?",
+      "choices": [
+        "shutdown -k now",
+        "telinit q",
+        "systemctl disable reboot",
+        "shutdown -c"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "en-154",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Which target is closest to runlevel 3?",
+      "choices": [
+        "graphical.target",
+        "rescue.target",
+        "multi-user.target",
+        "reboot.target"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "en-155",
+      "type": "command",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "shutdown option that reboots:",
+      "answer": [
+        "-r"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-156",
+      "type": "command",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Action keyword that defines the default runlevel:",
+      "answer": [
+        "initdefault"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-157",
+      "type": "multi",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Which commands work with runlevels on SysV? *(Choose 2)*",
+      "choices": [
+        "modinfo",
+        "lsmod",
+        "isolate",
+        "runlevel",
+        "telinit"
+      ],
+      "answer": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "en-158",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "A script needs only \"active\" or \"inactive\" for a unit. Which subcommand?",
+      "choices": [
+        "list-units",
+        "is-active",
+        "get-default",
+        "is-enabled"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "en-159",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "A filesystem should be mounted only when first accessed. Which unit type?",
+      "choices": [
+        "target",
+        "socket",
+        "automount",
+        "service"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "en-160",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Which command powers off a systemd machine?",
+      "choices": [
+        "systemctl isolate reboot",
+        "systemctl stop system",
+        "runlevel 0",
+        "systemctl poweroff"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "en-161",
+      "type": "command",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Directory of SysV service scripts:",
+      "answer": [
+        "/etc/init.d"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-162",
+      "type": "multi",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Which values select single-user mode in SysV? *(Choose 3)*",
+      "choices": [
+        "1",
+        "single",
+        "0",
+        "6",
+        "s"
+      ],
+      "answer": [
+        0,
+        1,
+        4
+      ]
+    },
+    {
+      "id": "en-163",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Ctrl+Alt+Del must be limited to certain users with shutdown -a. Which file lists them?",
+      "choices": [
+        "/etc/inittab.users",
+        "/etc/sudoers.d/reboot",
+        "/etc/at.allow",
+        "/etc/shutdown.allow"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "en-164",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "A server should boot to text mode from now on. Which command?",
+      "choices": [
+        "systemctl start runlevel5.target",
+        "systemctl isolate multi-user.target",
+        "telinit 5",
+        "systemctl set-default multi-user.target"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "en-165",
+      "type": "command",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "systemctl subcommand that shows the default target:",
+      "answer": [
+        "get-default"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-166",
+      "type": "command",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Type the command to restart sshd.service:",
+      "answer": [
+        "systemctl restart sshd.service"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-167",
+      "type": "fill",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Target equivalent to runlevel 3:",
+      "answer": [
+        "multi-user.target"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-168",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Where are SysV service scripts stored?",
+      "choices": [
+        "/etc/init/",
+        "/proc/init/",
+        "/etc/init.d/",
+        "/etc/systemd/system/"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "en-169",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "A SysV administrator must switch to maintenance mode. Which command?",
+      "choices": [
+        "telinit 0",
+        "telinit 6",
+        "telinit 1",
+        "telinit q"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "en-170",
+      "type": "multi",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Which statements about Upstart are correct? *(Choose 2)*",
+      "choices": [
+        "Ubuntu replaced it with systemd",
+        "It uses /etc/inittab for configuration",
+        "It is the current default on most distributions",
+        "Its jobs are in /etc/init/"
+      ],
+      "answer": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": "en-171",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "What is the format of an /etc/inittab line?",
+      "choices": [
+        "action:id:process:runlevels",
+        "id:process:runlevels:action",
+        "runlevels:id:process:action",
+        "id:runlevels:action:process"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "en-172",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Which command lists units currently loaded and active?",
+      "choices": [
+        "systemctl get-default",
+        "systemctl list-unit-files --boot",
+        "initctl units",
+        "systemctl list-units"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "en-173",
+      "type": "command",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Command that changes the SysV runlevel:",
+      "answer": [
+        "telinit"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-174",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Which PID does the service manager have?",
+      "choices": [
+        "0",
+        "1",
+        "100",
+        "2"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "en-175",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "What are the files in /etc/rc3.d/ usually?",
+      "choices": [
+        "Copies of unit files",
+        "Binary logs",
+        "Kernel modules",
+        "Symbolic links to scripts in /etc/init.d/"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "en-176",
+      "type": "command",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Type the command to enable httpd.service at boot:",
+      "answer": [
+        "systemctl enable httpd.service"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-177",
+      "type": "multi",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Before rebooting a shared server, which actions warn users? *(Choose 2)*",
+      "choices": [
+        "Edit /etc/fstab",
+        "Run dmesg",
+        "Use shutdown with a delay and message",
+        "Send a message with wall",
+        "Use telinit q"
+      ],
+      "answer": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "en-178",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Which systemd unit type saves the state of the systemd manager?",
+      "choices": [
+        "socket",
+        "target",
+        "snapshot",
+        "automount"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "en-179",
+      "type": "multi",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Which directories hold systemd unit files? *(Choose 2)*",
+      "choices": [
+        "/etc/systemd/system",
+        "/proc/systemd",
+        "/etc/rc0.d",
+        "/usr/lib/systemd/system",
+        "/etc/init.d"
+      ],
+      "answer": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": "en-180",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "All logged-in users must be warned before entering single-user mode. Which command?",
+      "choices": [
+        "dmesg",
+        "wall",
+        "write-boot",
+        "initctl"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "en-181",
+      "type": "command",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Type the command that reboots using telinit:",
+      "answer": [
+        "telinit 6"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-182",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "A server needs multi-user networking without a GUI on a classic SysV distribution. Which runlevel is typical?",
+      "choices": [
+        "1",
+        "3",
+        "6",
+        "5"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "en-183",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "The inittab default is 3 but the system always starts in runlevel 1. What is the likely cause?",
+      "choices": [
+        "1 or S is on the kernel command line",
+        "wall is disabled",
+        "getty uses respawn",
+        "/etc/rc3.d is a symlink folder"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "en-184",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Which action runs at initialization and ignores the runlevels field?",
+      "choices": [
+        "boot",
+        "wait",
+        "respawn",
+        "initdefault"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "en-185",
+      "type": "command",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "systemctl subcommand that switches to a target immediately:",
+      "answer": [
+        "isolate"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-186",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "A link is named /etc/rc1.d/K90network. What happens on entering runlevel 1?",
+      "choices": [
+        "The network service is started",
+        "Nothing, K means keep",
+        "The kernel module is killed permanently",
+        "The network service is stopped"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "en-187",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "A laptop should enter low power while keeping data in RAM. Which command?",
+      "choices": [
+        "telinit 0",
+        "systemctl reboot",
+        "systemctl suspend",
+        "systemctl hibernate"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "en-188",
+      "type": "multi",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Which systemctl subcommands change whether a unit starts at boot? *(Choose 2)*",
+      "choices": [
+        "enable",
+        "start",
+        "disable",
+        "status",
+        "stop"
+      ],
+      "answer": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "en-189",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Which command displays the default target?",
+      "choices": [
+        "systemctl is-default",
+        "runlevel --default",
+        "systemctl show-target",
+        "systemctl get-default"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "en-190",
+      "type": "command",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Daemon that manages ACPI power events:",
+      "answer": [
+        "acpid"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-191",
+      "type": "multi",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Which are systemd unit types? *(Choose 3)*",
+      "choices": [
+        "daemon",
+        "service",
+        "socket",
+        "runlevel",
+        "process",
+        "target"
+      ],
+      "answer": [
+        1,
+        2,
+        5
+      ]
+    },
+    {
+      "id": "en-192",
+      "type": "multi",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Which commands show whether sshd is running? *(Choose 2)*",
+      "choices": [
+        "systemctl enable sshd",
+        "systemctl status sshd",
+        "systemctl is-active sshd",
+        "systemctl get-default"
+      ],
+      "answer": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "en-193",
+      "type": "multi",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Which are ways to set or influence the systemd default target? *(Choose 3)*",
+      "choices": [
+        "The default.target symlink",
+        "Editing /etc/inittab",
+        "systemctl set-default",
+        "The systemd.unit kernel parameter",
+        "Running wall"
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "en-194",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "A web service is stopped and must be started now. Which command?",
+      "choices": [
+        "systemctl enable httpd.service",
+        "systemctl is-active httpd.service",
+        "systemctl start httpd.service",
+        "systemctl isolate httpd.service"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "en-195",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Which systemd unit type groups other units?",
+      "choices": [
+        "target",
+        "service",
+        "socket",
+        "mount"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "en-196",
+      "type": "multi",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Which are true about K and S links? *(Choose 2)*",
+      "choices": [
+        "K stops a service",
+        "S means stop",
+        "K means keep",
+        "S starts a service"
+      ],
+      "answer": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": "en-197",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "A link is named /etc/rc3.d/S20ssh. What does S mean?",
+      "choices": [
+        "The service is stopped",
+        "The service is single-user only",
+        "The service is started in runlevel 3",
+        "The service is suspended"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "en-198",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Where do local administrator unit files and overrides belong?",
+      "choices": [
+        "/var/lib/init/",
+        "/usr/lib/systemd/",
+        "/proc/systemd/",
+        "/etc/systemd/"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "en-199",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Maintenance must start in 15 minutes with a reboot. Which command?",
+      "choices": [
+        "shutdown -c +15",
+        "shutdown -r +15",
+        "reboot -t +15",
+        "shutdown -h 15:00"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "en-200",
+      "type": "command",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "File extension (suffix) of a service unit:",
+      "answer": [
+        ".service"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-201",
+      "type": "multi",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Which are valid time arguments for shutdown? *(Choose 3)*",
+      "choices": [
+        "5pm-tomorrow",
+        "now",
+        "later",
+        "+5",
+        "22:30"
+      ],
+      "answer": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "en-202",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Which runlevels mean the same on all SysV distributions?",
+      "choices": [
+        "0 to 6",
+        "2, 3 and 4",
+        "0, 1 and 6",
+        "3 and 5"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "en-203",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "What is the maximum length of the id field in inittab as covered by LPIC?",
+      "choices": [
+        "2 characters",
+        "4 characters",
+        "32 characters",
+        "16 characters"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "en-204",
+      "type": "command",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Command that shows the previous and current SysV runlevel:",
+      "answer": [
+        "runlevel"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-205",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "A service must no longer start at boot. Which command?",
+      "choices": [
+        "systemctl isolate unit.service",
+        "systemctl kill-boot unit.service",
+        "systemctl stop unit.service",
+        "systemctl disable unit.service"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "en-206",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "You changed /etc/inittab and want init to reread it without rebooting. Which command?",
+      "choices": [
+        "shutdown -c",
+        "telinit r",
+        "systemctl daemon-reload",
+        "telinit q"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "en-207",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Which SysV runlevel reboots the system?",
+      "choices": [
+        "0",
+        "3",
+        "1",
+        "6"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "en-208",
+      "type": "command",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Upstart control command used to list jobs:",
+      "answer": [
+        "initctl"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-209",
+      "type": "multi",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Which events can acpid handle? *(Choose 2)*",
+      "choices": [
+        "Lid closing",
+        "Kernel compiling",
+        "Low battery",
+        "Disk partitioning"
+      ],
+      "answer": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "en-210",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Which unit type is comparable to an /etc/fstab entry?",
+      "choices": [
+        "device",
+        "swapfile",
+        "mount",
+        "path"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "en-211",
+      "type": "command",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Main command to control systemd:",
+      "answer": [
+        "systemctl"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-212",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Which file configures systemd actions for power events?",
+      "choices": [
+        "/etc/systemd/logind.conf",
+        "/etc/acpi.inittab",
+        "/etc/systemd/power.target",
+        "/etc/shutdown.allow"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "en-213",
+      "type": "multi",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "A SysV service must start in runlevel 3 and stop in runlevel 1. Which links are correct? *(Choose 2)*",
+      "choices": [
+        "/etc/rc3.d/S20app",
+        "/etc/rc3.d/K20app",
+        "/etc/rc1.d/S80app",
+        "/etc/init.d/rc3",
+        "/etc/rc1.d/K80app"
+      ],
+      "answer": [
+        0,
+        4
+      ]
+    },
+    {
+      "id": "en-214",
+      "type": "multi",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Which are valid inittab actions? *(Choose 3)*",
+      "choices": [
+        "sysinit",
+        "respawn",
+        "reload",
+        "bootwait",
+        "restartall"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "id": "en-215",
+      "type": "command",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Cancel a pending shutdown. Type the command:",
+      "answer": [
+        "shutdown -c"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-216",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "You need to check whether nginx will start at boot. Which command?",
+      "choices": [
+        "systemctl start nginx",
+        "systemctl is-enabled nginx",
+        "systemctl is-active nginx",
+        "systemctl get-default nginx"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "en-217",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "An administrator set id:6:initdefault:. What happens?",
+      "choices": [
+        "The system reboots repeatedly",
+        "It starts the GUI",
+        "The line is ignored and rescue starts",
+        "It enters single-user mode"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "en-218",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Which inittab action sets the default runlevel?",
+      "choices": [
+        "sysinit",
+        "bootwait",
+        "initdefault",
+        "default"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "en-219",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "What does shutdown do without -h or -r on a SysV system?",
+      "choices": [
+        "Goes to single-user mode",
+        "Does nothing",
+        "Reboots",
+        "Suspends"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "en-220",
+      "type": "fill",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Signal sent after SIGTERM to remaining processes:",
+      "answer": [
+        "SIGKILL"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-221",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Which command lists Upstart jobs with state and PID?",
+      "choices": [
+        "initctl list",
+        "upstart -l",
+        "systemctl list-jobs",
+        "telinit list"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "en-222",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Where are Upstart job files located?",
+      "choices": [
+        "/etc/upstart.d/rc/",
+        "/etc/init/",
+        "/lib/upstart/",
+        "/etc/init.d/upstart/"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "en-223",
+      "type": "command",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "SysV configuration file (full path) with the default runlevel:",
+      "answer": [
+        "/etc/inittab"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-224",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Ctrl+Alt+Del must run a reboot. Which inittab action is used?",
+      "choices": [
+        "sysinit",
+        "powerfail",
+        "respawn",
+        "ctrlaltdel"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "en-225",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "On a systemd host, /sbin/init is usually a link to:",
+      "choices": [
+        "/lib/systemd/systemd",
+        "/bin/bash",
+        "/usr/bin/systemctl",
+        "/etc/init.d/rc"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "en-226",
+      "type": "multi",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Which commands reboot the system? *(Choose 3)*",
+      "choices": [
+        "shutdown -r now",
+        "telinit 6",
+        "telinit 1",
+        "shutdown -h now",
+        "systemctl reboot"
+      ],
+      "answer": [
+        0,
+        1,
+        4
+      ]
+    },
+    {
+      "id": "en-227",
+      "type": "command",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Power off immediately with shutdown. Type the command:",
+      "answer": [
+        "shutdown -h now"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-228",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "The server must power off at 23:00. Which command?",
+      "choices": [
+        "shutdown -c 23:00",
+        "telinit 23",
+        "shutdown -r 23:00",
+        "shutdown -h 23:00"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "en-229",
+      "type": "multi",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "After editing inittab incorrectly, you fix it. Which commands reload it? *(Choose 2)*",
+      "choices": [
+        "shutdown -c",
+        "telinit q",
+        "runlevel",
+        "telinit 6",
+        "telinit Q"
+      ],
+      "answer": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "en-230",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "You want only service units in the listing. Which option?",
+      "choices": [
+        "--type=service",
+        "--only-service",
+        "--unit=service",
+        "--class=service"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "en-231",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Which SysV runlevel shuts the system down?",
+      "choices": [
+        "0",
+        "6",
+        "1",
+        "5"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "en-232",
+      "type": "multi",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Which statements about shutdown are true? *(Choose 2)*",
+      "choices": [
+        "It only works with systemd",
+        "It prevents new logins",
+        "It notifies logged-in users",
+        "It never signals processes"
+      ],
+      "answer": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "en-233",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "A workstation must boot to a graphical login under SysV. Which runlevel is typical?",
+      "choices": [
+        "3",
+        "5",
+        "1",
+        "0"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "id": "en-234",
+      "type": "command",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Suspend the machine to disk with systemctl. Type the subcommand:",
+      "answer": [
+        "hibernate"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-235",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Which unit type represents hardware identified by the kernel?",
+      "choices": [
+        "device",
+        "service",
+        "mount",
+        "target"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "en-236",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Which runlevel is single-user mode?",
+      "choices": [
+        "1",
+        "5",
+        "3",
+        "2"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "en-237",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "A laptop should save memory to disk and power off completely. Which command?",
+      "choices": [
+        "systemctl hibernate",
+        "systemctl poweroff",
+        "systemctl suspend",
+        "shutdown -c"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "en-238",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "What does the output \"N 3\" from runlevel mean?",
+      "choices": [
+        "Previous is 3, current unknown",
+        "Next runlevel is 3",
+        "No previous runlevel, current is 3",
+        "No network in runlevel 3"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "en-239",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Which command lists all installed unit files and their enablement state?",
+      "choices": [
+        "systemctl list-units",
+        "systemctl show-all-boot",
+        "journalctl --list-boots",
+        "systemctl list-unit-files"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "en-240",
+      "type": "multi",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Which targets must not be set as default? *(Choose 2)*",
+      "choices": [
+        "multi-user.target",
+        "poweroff.target",
+        "graphical.target",
+        "reboot.target"
+      ],
+      "answer": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "en-241",
+      "type": "command",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Command that broadcasts a message to all terminals:",
+      "answer": [
+        "wall"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-242",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Which action makes init wait until the process finishes during the given runlevels?",
+      "choices": [
+        "respawn",
+        "once",
+        "wait",
+        "boot"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "en-243",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "You must switch to text mode immediately without rebooting. Which command?",
+      "choices": [
+        "systemctl set-default multi-user.target",
+        "systemctl enable multi-user.target",
+        "systemctl get-default multi-user.target",
+        "systemctl isolate multi-user.target"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "en-244",
+      "type": "command",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Make graphical.target the default. Type the full command:",
+      "answer": [
+        "systemctl set-default graphical.target"
+      ],
+      "match": "normalized"
+    },
+    {
+      "id": "en-245",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "A getty on tty1 must be restarted whenever it exits. Which inittab action?",
+      "choices": [
+        "boot",
+        "wait",
+        "sysinit",
+        "respawn"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "en-246",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Using telinit, how do you reboot the machine?",
+      "choices": [
+        "telinit 6",
+        "telinit 1",
+        "telinit 0",
+        "telinit R"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "en-247",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Which symbolic link defines the default target?",
+      "choices": [
+        "/lib/systemd/runlevel.conf",
+        "/etc/systemd/default.service",
+        "/etc/systemd/system/default.target",
+        "/etc/inittab.target"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "en-248",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "sshd must start automatically at every boot. Which command?",
+      "choices": [
+        "systemctl start sshd.service",
+        "systemctl set-default sshd.service",
+        "systemctl status sshd.service",
+        "systemctl enable sshd.service"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "id": "en-249",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Which unit type starts a service on incoming requests?",
+      "choices": [
+        "snapshot",
+        "device",
+        "socket",
+        "target"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "en-250",
+      "type": "single",
+      "topic": "101.3 Runlevels, boot targets, shutdown",
+      "tags": [
+        "lpic-101",
+        "en",
+        "101.3"
+      ],
+      "question": "Fine-grained actions on lid close and low battery are wanted outside logind. Which daemon?",
+      "choices": [
+        "acpid",
+        "crond",
+        "udevd",
+        "getty"
+      ],
+      "answer": [
+        0
+      ]
+    }
+  ]
+}
